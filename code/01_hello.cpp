@@ -9,6 +9,7 @@ using namespace std;
 
 int main() {
   // 读起来想是see out，表示打印到屏幕上
+  // <<是输入重定向符
   cout << "Hello World!";
   cout << "Have a good day!";
   // 打印数字
