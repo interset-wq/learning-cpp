@@ -3,6 +3,9 @@
  * append()追加
  * length()串长
  * size()是length()的别名
+ * 通过方括号获取字符
+ * 可以通过方括号表示法修改字符串的某个字符
+ * at()方法也可以实现类似于方括号的功能
  */
 
 #include <iostream>
@@ -29,5 +32,12 @@ int main()
   cout << "The length of the txt string is: " << txt.length();
   cout << endl;
   cout << "The length of the txt string is: " << txt.length();
+  cout << endl;
+  string myString = "Hello";
+  cout << myString[0] << endl;
+  // 修改字符
+  myString[0] = 'J';
+  cout << myString << endl;
+  cout << myString.at(myString.length() - 1);  // Last character
   return 0;
 }
