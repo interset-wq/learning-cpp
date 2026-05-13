@@ -6,6 +6,7 @@
 
 
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main()
@@ -15,22 +16,28 @@ int main()
   cout << myNum << "\n";
   myNum = 10;  // Now myNum is 10
   cout << myNum << "\n";  // Outputs 10
+
   // double
   double myFloatNum = 5.99;    // Floating point number (with decimals)
   cout << myFloatNum << endl;
+
   // char
   char myLetter = 'D';         // Character
   cout << myLetter << endl;
+
   // string
   string myText = "Hello";     // String (text)
   cout << myText << endl;
+
   // bool
   bool myBoolean = true;       // Boolean (true or false)
+  // 打印成1/0
   cout << myBoolean << endl;
 
   // cout函数明显比C语言的格式化输出函数printf灵活
   int myAge = 35;
   cout << "I am " << myAge << " years old.\n";
+  
   string name = "John";
   int age = 35;
   double height = 6.1;
